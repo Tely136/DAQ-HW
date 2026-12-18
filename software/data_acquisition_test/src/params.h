@@ -16,7 +16,7 @@
 #define COUNTS_ADDRESS  0x1F000000
 #define COUNTS_SIZE     0x10000
 
-#define CLOCK_HZ        50000000
+#define CLOCK_HZ        150000000
 
 // match the accumulation array in mcs.h
 #define MAX_BINS 128

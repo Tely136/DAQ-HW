@@ -2,7 +2,7 @@
 clc; clearvars;
 
 % keep clock_hz consistent with CLOCK_HZ in params.h
-clock_hz = 50000000;
+clock_hz = 150000000;
 server_address = "192.168.137.20";
 server_port = 8080;
 
@@ -12,10 +12,10 @@ ready_message = readline(daq);
 assert(ready_message == "READY", "DAQ not ready");
 
 %% Configure
-n_shots = 10;
+n_shots = 20;
 n_bins = 10;
 cycles_per_bin = 10;
-source_period_cycles = 4;
+source_period_cycles = 2;
 trigger_rate_hz = 20;
 
 validateattributes(n_shots, {'numeric'}, {'scalar','integer','positive','<=',intmax('int32')});
@@ -38,7 +38,7 @@ config_message = sprintf("CONFIG %u %u %u %u %.17g", ...
     n_shots, n_bins, cycles_per_bin, source_period_cycles, trigger_rate_hz);
 writeline(daq, config_message);
 
-%% Start and read data
+% Start and read data
 writeline(daq, "START");
 counts = double(read(daq, n_bins, "uint32"));
 counts = counts(:);

@@ -8,7 +8,7 @@
 		clocking0: clocking0 {
 			compatible = "xlnx,fclk";
 			assigned-clocks = <&clkc 15>;
-			assigned-clock-rates = <50000000>;
+			assigned-clock-rates = <150000000>;
 			#clock-cells = <0>;
 			clock-output-names = "fabric_clk";
 			clocks = <&clkc 15>;
@@ -21,7 +21,7 @@
 			#size-cells = <0>;
 			xlnx,afi-width = <1>;
 		};
-		BRAM_axi_bram_ctrl_0: BRAM_axi_bram_ctrl_0@42000000 {
+		BRAM_axi_bram_ctrl_0: BRAM-axi-bram-ctrl-0@42000000 {
 			xlnx,protocol = "AXI4";
 			xlnx,edk-special = "BRAM_CTRL";
 			compatible = "xlnx,axi-bram-ctrl-4.1" , "xlnx,axi-bram-ctrl";
@@ -53,7 +53,7 @@
 			xlnx,s-axi-id-width = <1>;
 			xlnx,name = "BRAM_axi_bram_ctrl_0";
 		};
-		MCS_multi_channel_scaler_0: multi_channel_scaler@40000000 {
+		MCS_multi_channel_scaler_0: multi-channel-scaler@40000000 {
 			interrupts = < 0 30 4 >;
 			compatible = "xlnx,multi-channel-scaler-1.0";
 			xlnx,ii = "undef";
@@ -63,7 +63,7 @@
 			xlnx,ip-name = "multi_channel_scaler";
 			reg = <0x40000000 0x10000>;
 			clocks = <&clkc 15>;
-			xlnx,clk-period = <10>;
+			xlnx,clk-period = <0x65baf8>;
 			xlnx,s-axi-control-data-width = <32>;
 			xlnx,edk-iptype = "PERIPHERAL";
 			status = "okay";
@@ -73,7 +73,7 @@
 			xlnx,latency = "undef";
 			xlnx,name = "MCS_multi_channel_scaler_0";
 		};
-		MCS_pulse_source_0: pulse_source@40010000 {
+		MCS_pulse_source_0: pulse-source@40010000 {
 			compatible = "xlnx,pulse-source-1.0";
 			xlnx,ii = "undef";
 			xlnx,machine = <64>;
@@ -81,7 +81,7 @@
 			xlnx,ip-name = "pulse_source";
 			reg = <0x40010000 0x10000>;
 			clocks = <&clkc 15>;
-			xlnx,clk-period = <10>;
+			xlnx,clk-period = <0x65baf8>;
 			xlnx,s-axi-control-data-width = <32>;
 			xlnx,edk-iptype = "PERIPHERAL";
 			status = "okay";

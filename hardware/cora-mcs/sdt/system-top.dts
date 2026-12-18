@@ -4,7 +4,8 @@
 #include "pcw.dtsi"
 / {
 	board = "cora-z7-07s";
-	compatible = "xlnx,cora-z7-07s-microblaze";
+	compatible = "xlnx,cora-z7-07s";
+	vivado-version = "2026.2";
 	device_id = "7z007s";
 	slrcount = <1>;
 	family = "Zynq";
