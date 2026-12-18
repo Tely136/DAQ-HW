@@ -1,3 +1,3 @@
-vitis_release=2026.1
+vitis_release=2026.2
 xsa=hardware/counter_wrapper.xsa
-xsa_sha256=c3f3fd82642f19022743ccd28fed7702dbe9709a838108d42e845c78da42eb66
+xsa_sha256=eaf0ba55ea37886da97fb7e1d581a23ccf79041270410f410da93ff4d0eaad4a
