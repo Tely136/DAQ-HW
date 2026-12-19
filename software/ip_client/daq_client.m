@@ -29,7 +29,8 @@ assert(double(n_shots) * double(cycles_per_bin) <= double(intmax('int32')), ...
 % allow for the acquisition time when using a slower trigger
 trigger_period_cycles = round(clock_hz / trigger_rate_hz);
 actual_trigger_rate_hz = clock_hz / trigger_period_cycles;
-daq.Timeout = max(120, 1.2 * n_shots / actual_trigger_rate_hz + 5);
+shot_window_s = double(n_bins) * double(cycles_per_bin) / clock_hz;
+daq.Timeout = max(120, 1.2 * n_shots * (shot_window_s + 1 / actual_trigger_rate_hz) + 5);
 fprintf("Trigger rate: requested %.9g Hz, programmed %.9g Hz\n", ...
         trigger_rate_hz, actual_trigger_rate_hz);
 
