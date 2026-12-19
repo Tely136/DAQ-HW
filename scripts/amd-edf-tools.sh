@@ -8,8 +8,8 @@ REPO_ROOT="$(cd -- "$SCRIPT_DIR/.." && pwd -P)"
 REPO_SDT_DIR="$REPO_ROOT/hardware/cora-mcs/sdt"
 
 # Paths and names to customize.
-VITIS_RELEASE="2026.1"
-VITIS_SETTINGS="/opt/Xilinx/2026.1/Vitis/settings64.sh"
+VITIS_RELEASE="2026.2"
+VITIS_SETTINGS="/opt/Xilinx/2026.2/Vitis/settings64.sh"
 SDT_DIR="/home/tely1/yocto/hardware/cora-mcs/sdt/"
 XSA_PATH="$REPO_ROOT/hardware/counter_wrapper.xsa"
 MACHINE_NAME="cora-mcs-generated"

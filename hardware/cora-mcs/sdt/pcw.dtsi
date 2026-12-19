@@ -10,7 +10,7 @@
 		bus-handle = <&amba>;
 	};
 	&amba {
-		processing_system7_0: processing_system7@0 {
+		processing_system7_0: processing-system7@0 {
 			xlnx,pcw-act-enet0-peripheral-freqmhz = <125>;
 			xlnx,pcw-nor-grp-sram-cs1-io = "<Select>";
 			xlnx,num-f2p-intr-inputs = <2>;
@@ -141,7 +141,7 @@
 			xlnx,pcw-nor-grp-sram-cs0-enable = <0>;
 			xlnx,pcw-clk1-freq = <10000000>;
 			xlnx,pcw-mio-48-slew = "slow";
-			xlnx,pcw-m-axi-gp0-freqmhz = <50>;
+			xlnx,pcw-m-axi-gp0-freqmhz = <142>;
 			xlnx,pcw-ttc0-clk2-peripheral-divisor0 = <1>;
 			xlnx,pcw-mio-45-slew = "slow";
 			xlnx,pcw-mio-23-iotype = "LVCMOS , 1.8V";
@@ -382,10 +382,10 @@
 			xlnx,pcw-ddr-priority-readport-1 = "<Select>";
 			xlnx,pcw-ddr-priority-readport-2 = "<Select>";
 			xlnx,pcw-en-pjtag = <0>;
-			xlnx,pcw-fclk0-peripheral-divisor0 = <5>;
+			xlnx,pcw-fclk0-peripheral-divisor0 = <7>;
 			xlnx,pcw-nor-cs0-t-tr = <1>;
 			xlnx,pcw-ddr-priority-readport-3 = "<Select>";
-			xlnx,pcw-fclk0-peripheral-divisor1 = <4>;
+			xlnx,pcw-fclk0-peripheral-divisor1 = <1>;
 			xlnx,pcw-gpio-emio-gpio-io = "<Select>";
 			xlnx,pcw-smc-peripheral-valid = <0>;
 			xlnx,pcw-uart1-peripheral-enable = <0>;
@@ -445,7 +445,7 @@
 			xlnx,pcw-mio-51-slew = "slow";
 			xlnx,pcw-fclk2-peripheral-divisor1 = <1>;
 			xlnx,pcw-fpga-fclk2-enable = <0>;
-			xlnx,pcw-clk0-freq = <50000000>;
+			xlnx,pcw-clk0-freq = <142857132>;
 			xlnx,pcw-mio-47-slew = "slow";
 			xlnx,pcw-sdio-peripheral-divisor0 = <10>;
 			xlnx,pcw-use-expanded-iop = <0>;
@@ -479,7 +479,7 @@
 			xlnx,pcw-uiparam-ddr-dq-0-propogation-delay = <160>;
 			xlnx,pcw-mio-24-slew = "slow";
 			xlnx,pcw-mio-44-direction = "inout";
-			xlnx,pcw-fpga0-peripheral-freqmhz = <50>;
+			xlnx,pcw-fpga0-peripheral-freqmhz = <150>;
 			xlnx,pcw-mio-8-iotype = "LVCMOS , 3.3V";
 			xlnx,pcw-iopll-ctrl-fbdiv = <20>;
 			xlnx,pcw-mio-45-iotype = "LVCMOS , 1.8V";
@@ -628,7 +628,7 @@
 			xlnx,pcw-mio-22-direction = "in";
 			xlnx,pcw-mio-47-pullup = "enabled";
 			xlnx,pcw-apu-clk-ratio-enable = "6:2:1";
-			xlnx,pcw-act-fpga0-peripheral-freqmhz = <50>;
+			xlnx,pcw-act-fpga0-peripheral-freqmhz = <0x883d3ac>;
 			xlnx,pcw-p2f-dmac2-intr = <0>;
 			xlnx,pcw-fclk2-peripheral-clksrc = "IO , PLL";
 			xlnx,pcw-usb1-usb1-io = "<Select>";
@@ -720,7 +720,7 @@
 			xlnx,pcw-mio-29-pullup = "enabled";
 			xlnx,pcw-mio-30-pullup = "enabled";
 			xlnx,trace-internal-width = <2>;
-			xlnx,pcw-s-axi-hp0-freqmhz = <50>;
+			xlnx,pcw-s-axi-hp0-freqmhz = <142>;
 			xlnx,pcw-mio-7-direction = "out";
 			xlnx,pcw-i2c0-reset-enable = <0>;
 			xlnx,pcw-mio-53-slew = "slow";
@@ -905,63 +905,63 @@
 			xlnx,pcw-mio-36-pullup = "enabled";
 			xlnx,pcw-spi0-grp-ss0-io = "<Select>";
 		};
-		ps7_pmu_0: ps7_pmu@f8891000 {
+		ps7_pmu_0: ps7-pmu@f8891000 {
 			compatible = "xlnx,ps7-pmu-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_pmu";
 			reg = <0xf8891000 0x1000 0xf8893000 0x1000>;
 			xlnx,name = "ps7_pmu_0";
 		};
-		ps7_ddr_0: ps7_ddr@100000 {
+		ps7_ddr_0: ps7-ddr@100000 {
 			compatible = "xlnx,ps7-ddr-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_ddr";
 			reg = <0x00100000 0x1ff00000>;
 			xlnx,name = "ps7_ddr_0";
 		};
-		ps7_ocmc_0: ps7_ocmc@f800c000 {
+		ps7_ocmc_0: ps7-ocmc@f800c000 {
 			compatible = "xlnx,ps7-ocmc-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_ocmc";
 			reg = <0xf800c000 0x1000>;
 			xlnx,name = "ps7_ocmc_0";
 		};
-		ps7_gpv_0: ps7_gpv@f8900000 {
+		ps7_gpv_0: ps7-gpv@f8900000 {
 			compatible = "xlnx,ps7-gpv-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_gpv";
 			reg = <0xf8900000 0x100000>;
 			xlnx,name = "ps7_gpv_0";
 		};
-		ps7_scuc_0: ps7_scuc@f8f00000 {
+		ps7_scuc_0: ps7-scuc@f8f00000 {
 			compatible = "xlnx,ps7-scuc-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_scuc";
 			reg = <0xf8f00000 0xfd>;
 			xlnx,name = "ps7_scuc_0";
 		};
-		ps7_iop_bus_config_0: ps7_iop_bus_config@e0200000 {
+		ps7_iop_bus_config_0: ps7-iop-bus-config@e0200000 {
 			compatible = "xlnx,ps7-iop-bus-config-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_iop_bus_config";
 			reg = <0xe0200000 0x1000>;
 			xlnx,name = "ps7_iop_bus_config_0";
 		};
-		ps7_ram_0: ps7_ram@0 {
+		ps7_ram_0: ps7-ram@0 {
 			compatible = "xlnx,ps7-ram-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_ram";
 			reg = <0x00000000 0x30000 0x00000000 0x40000>;
 			xlnx,name = "ps7_ram_0";
 		};
-		ps7_ram_1: ps7_ram@ffff0000 {
+		ps7_ram_1: ps7-ram@ffff0000 {
 			compatible = "xlnx,ps7-ram-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_ram";
 			reg = <0xffff0000 0xfe00>;
 			xlnx,name = "ps7_ram_1";
 		};
-		ps7_dma_ns: ps7_dma@f8004000 {
+		ps7_dma_ns: ps7-dma@f8004000 {
 			compatible = "xlnx,ps7-dma-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_dma";
@@ -969,35 +969,35 @@
 			reg = <0xf8004000 0x1000>;
 			xlnx,name = "ps7_dma_ns";
 		};
-		ps7_afi_0: ps7_afi@f8008000 {
+		ps7_afi_0: ps7-afi@f8008000 {
 			compatible = "xlnx,ps7-afi-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_afi";
 			reg = <0xf8008000 0x1000>;
 			xlnx,name = "ps7_afi_0";
 		};
-		ps7_afi_1: ps7_afi@f8009000 {
+		ps7_afi_1: ps7-afi@f8009000 {
 			compatible = "xlnx,ps7-afi-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_afi";
 			reg = <0xf8009000 0x1000>;
 			xlnx,name = "ps7_afi_1";
 		};
-		ps7_afi_2: ps7_afi@f800a000 {
+		ps7_afi_2: ps7-afi@f800a000 {
 			compatible = "xlnx,ps7-afi-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_afi";
 			reg = <0xf800a000 0x1000>;
 			xlnx,name = "ps7_afi_2";
 		};
-		ps7_afi_3: ps7_afi@f800b000 {
+		ps7_afi_3: ps7-afi@f800b000 {
 			compatible = "xlnx,ps7-afi-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_afi";
 			reg = <0xf800b000 0x1000>;
 			xlnx,name = "ps7_afi_3";
 		};
-		ps7_m_axi_gp0: ps7_m_axi_gp@40000000 {
+		ps7_m_axi_gp0: ps7-m-axi-gp@40000000 {
 			compatible = "xlnx,ps7-m-axi-gp-1.00.a";
 			status = "okay";
 			xlnx,ip-name = "ps7_m_axi_gp";

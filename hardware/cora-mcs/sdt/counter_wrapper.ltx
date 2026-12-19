@@ -11,7 +11,7 @@
                         "type": "XSDB_V3",
                         "name": "dbg_hub",
                         "spec": "labtools_xsdbm_v3",
-                        "clk_input_freq_hz": "50000000"
+                        "clk_input_freq_hz": "142857142"
                     },
                     {
                         "type": "ILA_V3",
@@ -36,8 +36,13 @@
                                 "portIndex": 0,
                                 "nets": [
                                     {
-                                        "name": "counter_i/MCS/stream_reader_0_data_in_TREADY",
-                                        "isBus": false
+                                        "name": "counter_i/MCS/trigger_0_out_r",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "counter_i/MCS/trigger_0_out_r[0]"
+                                            }
+                                        ]
                                     }
                                 ]
                             },
@@ -52,8 +57,13 @@
                                 "portIndex": 1,
                                 "nets": [
                                     {
-                                        "name": "counter_i/MCS/stream_generator_0_out_r_TVALID",
-                                        "isBus": false
+                                        "name": "counter_i/MCS/stream_generator_0_out_r_1",
+                                        "isBus": true,
+                                        "subnets": [
+                                            {
+                                                "name": "counter_i/MCS/stream_generator_0_out_r_1[0]"
+                                            }
+                                        ]
                                     }
                                 ]
                             },
@@ -68,11 +78,11 @@
                                 "portIndex": 2,
                                 "nets": [
                                     {
-                                        "name": "counter_i/MCS/trigger_0_out_r",
+                                        "name": "counter_i/MCS/stream_generator_0_out_r",
                                         "isBus": true,
                                         "subnets": [
                                             {
-                                                "name": "counter_i/MCS/trigger_0_out_r[0]"
+                                                "name": "counter_i/MCS/stream_generator_0_out_r[0]"
                                             }
                                         ]
                                     }
